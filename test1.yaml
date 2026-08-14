@@ -1,0 +1,12 @@
+name: testflow
+on: push
+
+jobs:
+  name: testjob
+  runs-on: ubuntu-latest
+  steps:
+   - name: Hello display
+     run: echo "Hello KKFUNDA"
+   - name: display the date
+     run: date 
+ 
